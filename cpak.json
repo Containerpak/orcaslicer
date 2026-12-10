@@ -4,7 +4,7 @@
   "name": "OrcaSlicer",
   "description": "Prepare models for 3D printing.",
   "version": "2.4.2",
-  "image": "ghcr.io/containerpak/orcaslicer@sha256:6d4b1435b6aebd8fbc63c05797029fdbae5525d9714f268424c44dedf5e9df05",
+  "image": "ghcr.io/containerpak/orcaslicer@sha256:f973fcea4cd8224eb71816966645fa2171c9e3f12d467facc7d0a77cd84af91d",
   "binaries": [
     "/usr/bin/orcaslicer"
   ],
